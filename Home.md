@@ -1,5 +1,5 @@
 Welcome to the QuickSnap wiki!
 
-![Img](Screenshot.png)
+![Img](\Screenshot.png)
 
 <img src="Screenshot.png" alt="image" />
